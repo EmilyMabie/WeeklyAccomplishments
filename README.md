@@ -2,7 +2,11 @@
 Weekly & Monthly Accomplishments
   </h1>
 
-**Emily Mabie**, AI Innovation Lead at [Zapier](https://zapier.com/). Madison, WI. [LinkedIn](https://www.linkedin.com/in/emily-mabie/). [emily.mabie@zapier.com](mailto:emily.mabie@zapier.com)
+**Emily Mabie**, AI Innovation Lead at [Zapier](https://zapier.com/). Remote, Madison, WI. [LinkedIn](https://www.linkedin.com/in/emily-mabie/). [emily.mabie@zapier.com](mailto:emily.mabie@zapier.com). [schmertort@gmail.com](mailto:schmertort@gmail.com) (my personal inbox gets a lot of spam, so please make your intentions clear in the subject line or I might miss it).
+
+**Open to hearing from startups, established enterprises, and anything in between.** I work remote from Madison, Wisconsin, and while I love traveling for work, I'm not open to relocating.
+
+**Focus:** AI enablement, AI adoption, AI transformation, AI fluency, HR and People automation, marketing and thought leadership.
 
 Public monthly record of the work, November 2021 to present.
 
