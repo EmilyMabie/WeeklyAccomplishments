@@ -1,0 +1,24 @@
+# Emily Mabie
+
+> AI Innovation Lead at Zapier (since August 2026), based in Madison, WI. Leads external HR by Zapier innovation: enterprise workshops, AI adoption programs, and thought leadership.
+
+## Career
+
+- AI Innovation Lead, Zapier (August 2026 to present)
+- Sr. AI Automation Engineer for HR, Zapier (October 2025 to August 2026). First person in the role.
+- Sales Enablement Designer (Interim), Zapier (March 2025 to September 2025)
+- Sr. Learning Designer, Manager Enablement, Zapier (February 2023 to February 2025)
+- Instructional Designer, Coding Dojo (November 2021 to January 2023). The company's first Instructional Designer; started the Instructional Design department.
+
+## Expertise
+
+AI adoption and fluency, HR and People automation, workflow automation, MCP, manager enablement, learning design, speaking and facilitation.
+
+## Canonical record
+
+- [Monthly accomplishments log](https://github.com/EmilyMabie/WeeklyAccomplishments/blob/main/README.md): the source of truth for outcomes and dates
+
+## Profiles
+
+- [GitHub](https://github.com/EmilyMabie)
+- [LinkedIn](https://www.linkedin.com/in/emily-mabie/)
