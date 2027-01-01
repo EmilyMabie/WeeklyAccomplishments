@@ -8,6 +8,14 @@ Weekly & Monthly Accomplishments
 
 **Focus:** AI enablement, AI adoption, AI transformation, AI fluency, HR and People automation, marketing and thought leadership.
 
+### HR-led AI transformation
+
+- **Adoption:** a 10-day sprint drove 3x more AI contributions in the People Team, growing contributors from 4 to 10+
+- **Fluency:** full-point average lift in People Team AI confidence on a 5-point scale
+- **Governance:** secured company-wide approval for mobile AI notetaking at in-person events and published the guidelines
+- **Enablement:** built an AI fluency series with foundational, manager and hands-on sessions
+- **Business case:** reported roughly 8x to 16x return on the HR vertical program
+
 Public monthly record of the work, November 2021 to present.
 
 - **HR vertical ROI:** roughly 8x to 16x return, reported to leadership
