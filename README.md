@@ -2,6 +2,17 @@
 Weekly & Monthly Accomplishments
   </h1>
 
+**Emily Mabie**, AI Innovation Lead at [Zapier](https://zapier.com/). Madison, WI. [LinkedIn](https://www.linkedin.com/in/emily-mabie/). [emily.mabie@zapier.com](mailto:emily.mabie@zapier.com)
+
+Public monthly record of the work, November 2021 to present.
+
+- **HR vertical ROI:** roughly 8x to 16x return, reported to leadership
+- **Pipeline:** contributed to 400%+ HR pipeline growth; a build-along series passed 57% of the full-year goal in under two months
+- **Citizen Governance Launch:** 5,948 registrations, 1,978 attendees, 837 ICP registrations
+- **Reach:** 1.41M LinkedIn impressions in H1 2026, #2 in Zapier's influencer program
+- **Speaking:** CultureCon, Community Sprints, Transform 2027
+- **Department builder:** first Instructional Designer at Coding Dojo; started the Instructional Design department
+
 ![An illustration of writing accomplishments on a list.](https://github.com/EmilyMabie/WeeklyAccomplishments/blob/main/Screen%20Shot%202021-10-27%20at%209.02.55%20AM.png)
 
 When you reach the top of a mountain, it can be hard to look back at where you started and realize just how hard you worked to ascend. To ensure I never lose sight of my progress, this is a running log of my weekly and/or monthly work accomplishments during my time as an Instructional Designer at Coding Dojo, as a Learning Designer at Zapier, as a Sr. AI Automation Engineer for HR at Zapier, and as an AI Innovation Lead at Zapier!
